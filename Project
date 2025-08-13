@@ -1,0 +1,13 @@
+#Importoing Libraries
+import numpy as np
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+import warnings 
+warnings.filterwarnings('ignore')
+#Loading the data set
+df= pd.read_csv('D:\Project\hotel_bookings.csv')
+# EDA and Data Cleaning
+#print(df.head())
+#print(df.tail())
+print(df.shape)
